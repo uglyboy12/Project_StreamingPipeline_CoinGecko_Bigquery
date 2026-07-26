@@ -1,10 +1,10 @@
-# Real-Time Crypto Price Intelligence Pipeline
+# Project Real-Time Crypto Coin Gecko
 
 Proyek ini adalah pipeline data streaming otomatis untuk memantau harga 10 koin crypto terpopuler secara real-time. Data diambil langsung dari CoinGecko API, diproses secara instan, lalu disimpan di Google BigQuery untuk analisis historis, dengan pengawasan otomatis dari Apache Airflow.
 
 ---
 
-## Penjelasan Proyek
+## Penjelasan Project
 
 ### 1. Situation (Situasi)
 * **Pergerakan Crypto Sangat Cepat:** Harga cryptocurrency berubah setiap detik. Menggunakan sistem batch biasa (misalnya ditarik per jam) membuat kita terlambat mendeteksi lonjakan harga ekstrem .
