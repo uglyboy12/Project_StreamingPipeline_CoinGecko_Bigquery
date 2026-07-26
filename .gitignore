@@ -1,0 +1,25 @@
+# Virtual environment
+crypto-pipeline/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# Credentials & Sensitive info
+service-account.json
+.env
+
+# Spark Checkpoints & temporary files
+tmp/
+checkpoints/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Other system files
+.DS_Store
+Thumbs.db
